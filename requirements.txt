@@ -1,18 +1,23 @@
 # GerdsenAI Document Builder Requirements
 # Python 3.9+ required
+#
+# These are minimum versions (`>=`), not exact pins. Exact pins / hash-locked
+# files freeze platform-specific wheels and break macOS/Windows/Linux installs.
+# pip will install the newest release compatible with the local interpreter.
+# Enable GitHub Dependabot (pip + github-actions) to keep floors current.
 
 # Core PDF Generation
 reportlab>=4.0.0
 
 # Markdown Processing
-markdown>=3.5.0
-pymdown-extensions>=10.0
+markdown>=3.8.1  # CVE-2025-69534
+pymdown-extensions>=10.21.3  # CVE-2025-68142, CVE-2026-46338 (Python 3.10+ resolves 11.0.1+)
 
 # HTML/XML Processing
 beautifulsoup4>=4.12.0
 
 # Image Processing
-Pillow>=10.0.0
+Pillow>=11.3.0  # CVE-2023-50447, CVE-2024-28219 (Python 3.10+ resolves 12.3/13.x)
 
 # Configuration
 pyyaml>=6.0
@@ -22,7 +27,7 @@ mermaid-cli>=0.1.2
 playwright>=1.40.0
 
 # HTTP requests (for potential fallback scenarios)
-requests>=2.31.0
+requests>=2.32.4  # CVE-2024-35195, CVE-2024-47081 (Python 3.10+ resolves 2.33+)
 
 # Optional for development
 watchdog>=3.0.0  # File system monitoring

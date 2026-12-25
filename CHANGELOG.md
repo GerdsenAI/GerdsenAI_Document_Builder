@@ -4,6 +4,15 @@ All notable changes to the GerdsenAI Document Builder.
 
 ---
 
+## [Unreleased]
+
+### Security
+- GitHub Actions release workflow uses least-privilege permissions (`contents: read` by default; `contents: write` only on the release job) and SHA-pins third-party actions
+- Raised `requirements.txt` minimums for verified CVEs: Markdown ≥3.8.1, pymdown-extensions ≥10.21.3, Pillow ≥11.3.0, requests ≥2.32.4
+- Kept `>=` floors (no lockfile) so pip can still install platform-specific wheels on macOS, Windows, and Linux
+
+---
+
 ## [3.0.0] — 2026-03-31
 
 ### Added
