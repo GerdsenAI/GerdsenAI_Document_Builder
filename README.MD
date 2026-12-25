@@ -428,7 +428,9 @@ See [CHANGELOG.md](CHANGELOG.md) for a detailed version history.
 
 MIT License — Copyright (c) 2025 GerdsenAI
 
-See [LICENSE.txt](LICENSE.txt) for full text.
+See [LICENSE](LICENSE) for the full license text.
+
+Third-party dependency licenses are listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 ---
 
