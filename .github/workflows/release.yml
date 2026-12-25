@@ -30,7 +30,8 @@ jobs:
           cp config.yaml release/
           cp requirements.txt release/
           cp -r Assets release/
-          cp LICENSE.txt release/ 2>/dev/null || true
+          cp LICENSE release/
+          cp THIRD_PARTY_NOTICES.md release/
           mkdir -p release/To_Build release/PDFs release/Logs
           echo "$VERSION" > release/.release_version
           tar czf "GerdsenAI_Document_Builder-${VERSION}.tar.gz" -C release .
