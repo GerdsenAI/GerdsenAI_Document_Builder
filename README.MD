@@ -393,9 +393,9 @@ mermaid:
 | Package | Purpose | License |
 |---------|---------|---------|
 | [ReportLab](https://www.reportlab.com/) ≥4.0 | PDF generation | BSD |
-| [Python-Markdown](https://python-markdown.github.io/) ≥3.5 | Markdown → HTML | BSD |
+| [Python-Markdown](https://python-markdown.github.io/) ≥3.8.1 | Markdown → HTML | BSD |
 | [Beautiful Soup 4](https://www.crummy.com/software/BeautifulSoup/) ≥4.12 | HTML parsing | MIT |
-| [Pillow](https://pillow.readthedocs.io/) ≥10.0 | Image processing | HPND |
+| [Pillow](https://pillow.readthedocs.io/) ≥11.3 | Image processing | HPND |
 | [PyYAML](https://pyyaml.org/) ≥6.0 | Config & front matter parsing | MIT |
 | [mermaid-cli](https://github.com/seigok/mermaid-cli-python) | Mermaid diagram rendering | MIT |
 | [Playwright](https://playwright.dev/) | Chromium for Mermaid | Apache 2.0 |
